@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Estadística_web</title>
+
+  <style>
+    /* ===== ESTILOS GENERALES ===== */
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: linear-gradient(135deg, #1e1b4b, #312e81, #0f172a);
+      background-size: 300% 300%;
+      animation: gradientMove 12s ease infinite;
+      color: #f8fafc;
+    }
+
+    @keyframes gradientMove {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    /* ===== HEADER ===== */
+    header {
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      background: rgba(15, 23, 42, 0.8);
+      backdrop-filter: blur(8px);
+      z-index: 1000;
+    }
+
+    .logo-container {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .logo {
+      width: 55px;
+      border-radius: 12px;
+    }
+
+    nav a {
+      color: #e0e7ff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #38bdf8;
+    }
+
+    /* ===== HERO ===== */
+    .hero {
+      padding: 70px 30px;
+      text-align: center;
+    }
+
+    .hero-imagen-pequena {
+      width: 220px;
+      border-radius: 20px;
+      margin-bottom: 25px;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      max-width: 600px;
+      margin: auto;
+    }
+
+    .btn {
+      margin-top: 30px;
+      padding: 14px 32px;
+      background: #6366f1;
+      color: white;
+      border-radius: 30px;
+      font-size: 1.1rem;
+      border: none;
+      cursor: pointer;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #4f46e5;
+    }
+
+    /* ===== SERVICIOS ===== */
+    .servicios {
+      padding: 80px 40px;
+      text-align: center;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 30px;
+      margin-top: 40px;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.08);
+      padding: 25px;
+      border-radius: 20px;
+      backdrop-filter: blur(10px);
+      transition: 0.3s;
+      text-align: left;
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 15px;
+      margin-bottom: 15px;
+    }
+
+    .card:hover {
+      background: rgba(255,255,255,0.15);
+      transform: translateY(-6px);
+    }
+
+    /* ===== CREADOR ===== */
+    .creador {
+      padding: 80px 40px;
+      text-align: center;
+      background: rgba(15, 23, 42, 0.6);
+    }
+
+    .creador-card {
+      max-width: 600px;
+      margin: auto;
+      background: rgba(255,255,255,0.08);
+      padding: 35px;
+      border-radius: 25px;
+    }
+
+    .creador h3 {
+      margin-top: 0;
+      color: #38bdf8;
+    }
+
+    /* ===== CONTACTO ===== */
+    .contacto {
+      padding: 80px 40px;
+      text-align: center;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      background: rgba(15, 23, 42, 0.9);
+      font-size: 0.95rem;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="logo-container">
+      <img src="logo.jpg" class="logo" alt="Logo">
+      <h2>BIENVENIDOS Estadísticos</h2>
+    </div>
+
+    <nav>
+      <a href="#inicio">Inicio</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#creador">Creador</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section id="inicio" class="hero">
+    <img src="logo.jpg" class="hero-imagen-pequena" alt="Hero">
+
+    <iframe width="560" height="315"
+      src="https://www.youtube.com/embed/xrQ1YH0PnrM"
+      frameborder="0"
+      allowfullscreen>
+    </iframe>
+
+    <h1>Soluciones tecnológicas modernas 2026</h1>
+    <p>Desarrollamos proyectos en R, Python, Shiny y automatización de datos.</p>
+
+    <button class="btn">Empezar ahora</button>
+  </section>
+
+  <!-- SERVICIOS -->
+  <section id="servicios" class="servicios">
+    <h2>Servicios</h2>
+
+    <div class="cards">
+      <div class="card">
+        <img src="imagen1.jpg">
+        <h3>Diseño Web</h3>
+        <p>Landing pages modernas y profesionales.</p>
+      </div>
+
+      <div class="card">
+        <img src="imagen2.jpg">
+        <h3>Dashboards</h3>
+        <p>R Shiny, Python y Power BI.</p>
+
+        <iframe
+          src="https://fqtgfb-stalin-duchi.shinyapps.io/appduchi/"
+          width="100%" height="300"
+          style="border-radius: 10px;">
+        </iframe>
+      </div>
+
+      <div class="card">
+        <img src="imagen3.jpg">
+        <h3>Automatización</h3>
+        <p>Scripts inteligentes y reportes automáticos.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CREADOR -->
+  <section id="creador" class="creador">
+    <div class="creador-card">
+      <h3>Creador</h3>
+      <p><strong>Nombre:</strong> Mabel Anguisaca</p>
+      <p><strong>Profesión:</strong>  Desarrollador Estadística & Creadora de paguinas web</p>
+      <p><strong>Lenguajes:</strong> Python, SQL, HTML.Rstudio, C+</p>
+      <p><strong>Correo:</strong> paolam0014@gmail.com</p>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section id="contacto" class="contacto">
+    <h2>Contacto</h2>
+    <p>📧 paolam0014@gmail.com</p>
+  </section>
+
+  <footer>
+    © 2026 | Desarrollado por Str.Mabel Anguisaca
+  </footer>
+
+</body>
+</html>
